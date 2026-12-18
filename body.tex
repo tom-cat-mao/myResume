@@ -17,14 +17,14 @@ Global Monetization · Platform Quality · Creative and Ecosystem
 \datedline{个人开源项目 \quad Python / LangChain / ADB / MLX}{\href{https://github.com/tom-cat-mao/TaskWizard}{GitHub: TaskWizard}}
 \begin{itemize}
   \item \textbf{架构重构：}将 Open-AutoGLM 演进为 LLM 驱动的 thin-loop，以模型自主选择工具替代固定节点编排，运行时负责执行、上下文与风险预警；实机测试中，15 分钟以上任务成功率由 20\% 提升至 90\%。
-  \item \textbf{插件化运行时：}通过能力注册表与事件总线组合安全、预算、记忆等模块，支持工具替换、模型 Provider 扩展与各角色模型配置；执行引擎以独立 runner 子进程与 NiceGUI 控制台经文件 IPC 解耦，支持任务重连、事件回放与脱敏 trace。
+  \item \textbf{插件化运行时：}通过能力注册表与事件总线组合安全、预算、记忆模块，支持工具替换与各角色模型配置；runner 子进程与 NiceGUI 控制台经文件 IPC 解耦，支持任务重连与事件回放。
   \item \textbf{多模态定位：}结合截图与 Accessibility Tree，以批次标识校验 marks 时效；将 \mbox{LocateAnything} 封装为视觉定位工具，支持容器/锚点裁剪与坐标回映射，覆盖控件缺失和定位歧义场景。
-  \item \textbf{上下文与经验：}截图滚动剪除、历史 marks 折叠与 TaskDoc 任务板固定保留，两阈值自动压缩生成交接摘要并跨压缩累计 token 用量；构建 App-KB 与 episode 经验档案，基于 sqlite-vec/FTS5 与本地 MLX 嵌入召回，离线蒸馏规则经模型复核分级后受控回注。
+  \item \textbf{上下文与经验：}截图滚动剪除、marks 折叠与 TaskDoc 任务板保留，两阈值自动压缩生成交接摘要；App-KB 与 episode 经验档案基于 sqlite-vec/FTS5 与本地 MLX 嵌入召回，蒸馏规则经模型复核后受控回注。
 \end{itemize}
 
 \datedline{\textbf{开源实践 \quad Agent Harness 与 macOS 原生应用}}{2026.10 -- 至今}
 \begin{itemize}
-  \item \textbf{Agent Harness：}复现 SoL-Pi 效率机制（动作融合、观测打包、在线上下文压缩），开发多 coding agent CLI 并行调度与运行中引导扩展。
+  \item \textbf{Agent Harness：}复现 SoL-Pi 效率机制（动作融合、观测打包、上下文压缩），开发多 agent CLI 并行调度扩展。
   \item \textbf{macOS 应用：}以 SwiftUI 开发 sbtfix、AeroSpaceBar 等原生菜单栏工具，并向上游贡献 PR。
 \end{itemize}
 

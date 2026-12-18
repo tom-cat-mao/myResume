@@ -17,14 +17,14 @@ Global Monetization · Platform Quality · Creative and Ecosystem
 \datedline{Personal open-source project \quad Python / LangChain / ADB / MLX}{\href{https://github.com/tom-cat-mao/TaskWizard}{GitHub: TaskWizard}}
 \begin{itemize}
   \item \textbf{Architecture Refactor:} Evolved Open-AutoGLM into an LLM-driven thin loop, replacing fixed node orchestration with model-selected tools while the runtime owns execution, context, and risk alerts; on-device success on 15+ minute tasks rose from 20\% to 90\%.
-  \item \textbf{Pluggable Runtime:} Composed safety, budget, and memory modules through a capability registry and event bus, enabling tool swaps, Provider extensions, and per-role model configuration; the runner subprocess is decoupled from the NiceGUI console via file IPC, with task reconnection, event replay, and redacted traces.
+  \item \textbf{Pluggable Runtime:} Composed safety, budget, and memory modules through a capability registry and event bus, enabling tool swaps and per-role model configuration; the runner subprocess is decoupled from the NiceGUI console via file IPC, with task reconnection and event replay.
   \item \textbf{Multimodal Grounding:} Fused screenshots with the Accessibility Tree, validating mark freshness via batch identifiers; wrapped \mbox{LocateAnything} as a visual grounding tool with container/anchor cropping and coordinate remapping, covering missing-widget and ambiguous-grounding cases.
-  \item \textbf{Context \& Experience:} Scroll-based screenshot eviction, mark folding, and a pinned TaskDoc board with two-threshold auto-compaction preserving tool-call/receipt pairs and per-role token usage; App-KB and episode archives recalled over sqlite-vec/FTS5 with local MLX embeddings, offline-distilled rules reinjected under control after model review.
+  \item \textbf{Context \& Experience:} Scroll-based screenshot eviction, mark folding, and a pinned TaskDoc board with two-threshold auto-compaction; App-KB and episode archives recalled over sqlite-vec/FTS5 with local MLX embeddings, distilled rules reinjected under control after model review.
 \end{itemize}
 
 \datedline{\textbf{Open Source \quad Agent Harness \& macOS Native Apps}}{Oct 2026 -- Present}
 \begin{itemize}
-  \item \textbf{Agent Harness:} Reproduced SoL-Pi efficiency mechanisms (action fusion, observation packing, online context compaction); built an extension for parallel dispatch across coding agent CLIs with mid-run steering.
+  \item \textbf{Agent Harness:} Reproduced SoL-Pi efficiency mechanisms (action fusion, observation packing, context compaction); built an extension for parallel dispatch across coding agent CLIs.
   \item \textbf{macOS Apps:} Built native SwiftUI menu-bar tools including sbtfix and AeroSpaceBar, with PRs contributed upstream.
 \end{itemize}
 
