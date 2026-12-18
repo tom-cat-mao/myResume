@@ -48,15 +48,6 @@ jobs:
             fi
           done
 
-      - name: Upload PDFs for debugging
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: resumes
-          path: |
-            resume.pdf
-            resume-en.pdf
-
       - name: Create release
         run: |
           gh release create "$GITHUB_REF_NAME" resume.pdf resume-en.pdf \
