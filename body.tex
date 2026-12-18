@@ -23,11 +23,10 @@ Global Monetization · Platform Quality · Creative and Ecosystem
   \item \textbf{运行与诊断：}执行引擎采用独立 runner 子进程，与 NiceGUI 控制台通过文件 IPC 解耦；支持任务重连、事件回放、截图/工具回执诊断与脱敏 trace，便于复盘模型决策和执行问题。
 \end{itemize}
 
-\datedline{\textbf{nxnative \quad Switch 游戏 Apple 原生运行}}{2026.10 -- 至今}
-\datedline{个人开源项目 \quad C++ / Metal / SPIR-V}{\href{https://github.com/tom-cat-mao/nxnative}{GitHub: nxnative}}
+\datedline{\textbf{开源实践 \quad Agent Harness 与 macOS 原生应用}}{2026.10 -- 至今}
 \begin{itemize}
-  \item 非模拟器方案：通过 NSO 重写器与 Horizon HLE 宿主，将 NSP 游戏包一键转换为可侧载 IPA，使游戏原生代码直接在 Apple 芯片上运行，覆盖《旷野之息》《超级马里奥：奥德赛》等 30 余款作品。
-  \item 实现 NVN$\rightarrow$Metal 图形层，将 Maxwell shader 经 SPIR-V 转译为 Metal Shading Language，重建 Switch 图形栈，多款作品以 60 fps 运行。
+  \item \textbf{Agent Harness：}复现 SoL-Pi 效率机制（动作融合、观测打包、在线上下文压缩），开发多 coding agent CLI 调度扩展，支持并行分发与运行中引导。
+  \item \textbf{macOS 应用：}以 SwiftUI 开发 Kumo 代理客户端（提供 agent 友好 CLI）、sbtfix 耳机控制等原生菜单栏工具。
 \end{itemize}
 
 \logosection{\faCogs}{专业技能}

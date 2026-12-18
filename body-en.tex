@@ -23,11 +23,10 @@ Global Monetization · Platform Quality · Creative and Ecosystem
   \item \textbf{Runtime \& Diagnostics:} Isolated the execution engine in a standalone runner subprocess, decoupled from the NiceGUI console via file IPC; supports task reconnection, event replay, tool-receipt diagnostics, and redacted traces for post-mortem review.
 \end{itemize}
 
-\datedline{\textbf{nxnative \quad Native Switch Games on Apple Silicon}}{Oct 2026 -- Present}
-\datedline{Personal open-source project \quad C++ / Metal / SPIR-V}{\href{https://github.com/tom-cat-mao/nxnative}{GitHub: nxnative}}
+\datedline{\textbf{Open Source \quad Agent Harness \& macOS Native Apps}}{Oct 2026 -- Present}
 \begin{itemize}
-  \item Not an emulator: an NSO rewriter plus a Horizon HLE host turn NSP game packages into sideloadable IPAs, running game code directly on Apple silicon across 30+ titles including Breath of the Wild and Super Mario Odyssey.
-  \item Built the NVN-to-Metal graphics layer, translating Maxwell shaders through SPIR-V into Metal Shading Language to rebuild the Switch graphics stack, with several titles running at 60 fps.
+  \item \textbf{Agent Harness:} Reproduced SoL-Pi efficiency mechanisms (action fusion, observation packing, online context compaction); built an extension dispatching tasks to multiple coding agent CLIs in parallel with mid-run steering.
+  \item \textbf{macOS Apps:} Built native SwiftUI menu-bar tools including Kumo (Mihomo proxy client with an agent-friendly CLI) and sbtfix (Sony headphone control).
 \end{itemize}
 
 \logosection{\faCogs}{Skills}
